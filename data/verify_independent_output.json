@@ -1,0 +1,28 @@
+{
+ "checks": {
+  "rows": true,
+  "by_layer": true,
+  "status_counts": true,
+  "initial_sum": true,
+  "revised_sum": true,
+  "spent_sum": true,
+  "drift_basis_rows": true,
+  "drift_pct": true,
+  "spent_pct_revised_matched": true,
+  "unique_pairs": true,
+  "district_mentions": true,
+  "pct_complete_valid": true
+ },
+ "pass": true,
+ "recomputed": {
+  "rows": 1456,
+  "initial_sum": 3626847726.59,
+  "revised_sum": 346891449.22,
+  "spent_sum": 1304983591.7,
+  "drift_basis_rows": 271,
+  "drift_pct": 7.04,
+  "spent_pct_revised_matched": 21.73,
+  "unique_pairs": 1361,
+  "district_mentions": 1667
+ }
+}

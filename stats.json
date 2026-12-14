@@ -1,0 +1,692 @@
+{
+ "dataset": "Capital Project Management System (Capital_Project_Management_System_view, ArcGIS FeatureServer layers 1-4: Lines, Polygons, Countywide, Points), Metropolitan Government of Nashville and Davidson County (services2.arcgis.com/HdTo6HJqh92wn4D8)",
+ "snapshot_date": "2026-12-14",
+ "rows": 1456,
+ "server_count_total": 1456,
+ "by_layer": {
+  "1": {
+   "server_count": 657,
+   "pulled_rows": 657
+  },
+  "2": {
+   "server_count": 99,
+   "pulled_rows": 99
+  },
+  "3": {
+   "server_count": 64,
+   "pulled_rows": 64
+  },
+  "4": {
+   "server_count": 636,
+   "pulled_rows": 636
+  }
+ },
+ "by_layer_name": {
+  "Lines": 657,
+  "Points": 636,
+  "Polygons": 99,
+  "Countywide": 64
+ },
+ "verified_count_2026_12_13": 1461,
+ "count_change_since_verification_derived": -5,
+ "unit": "one row = one capital project record as published in one of the four geometry layers. All rows are kept as the published unit; there is no project ID field.",
+ "duplicates": {
+  "unique_name_department_pairs": 1361,
+  "rows_in_duplicate_pairs": 149,
+  "pairs_appearing_more_than_once": 54,
+  "exact_duplicate_rows_excluding_ids_and_layer": 0,
+  "handling": "all rows kept as published; pair counts are reported alongside row counts so a reader can see the maximum possible overlap. Exact duplicate rows excluding IDs and layer: see value."
+ },
+ "overall_budgets_all_rows": {
+  "initial_sum_all_rows": 3626847726.59,
+  "revised_sum_all_rows": 346891449.22,
+  "spent_sum_all_rows": 1304983591.7,
+  "funded_current_sum_all_rows": 78204602.0,
+  "committed_sum_all_rows": 63709996.61,
+  "warning": "these all-row sums cover different row sets per field (RevisedBudget is null on 428 rows and zero on 693; TotalSpentToDate is null on 222) and must NOT be divided by each other. Rates in this brief use the stated matched bases below."
+ },
+ "budget_field_coverage": {
+  "InitialBudget": {
+   "null": 6,
+   "zero": 300,
+   "positive": 1150
+  },
+  "RevisedBudget": {
+   "null": 428,
+   "zero": 693,
+   "positive": 335
+  },
+  "TotalSpentToDate": {
+   "null": 222,
+   "zero": 953,
+   "positive": 281
+  },
+  "CurrentAmountFunded": {
+   "null": 428,
+   "zero": 849,
+   "positive": 179
+  },
+  "TotalFundsCommitted": {
+   "null": 428,
+   "zero": 852,
+   "positive": 176
+  }
+ },
+ "drift_both_budgets_positive": {
+  "basis_rows": 271,
+  "basis_note": "rows with InitialBudget > 0 AND RevisedBudget > 0 only; null and zero budgets are treated as no budget recorded and excluded",
+  "initial_sum": 293305363.46,
+  "revised_sum": 313965775.22,
+  "drift_dollars_derived": 20660411.76,
+  "drift_pct_derived": 7.04,
+  "rows_revised_up": 55,
+  "rows_revised_down": 31,
+  "rows_unchanged": 185,
+  "median_drift_dollars": 0.0
+ },
+ "spent_vs_revised_revised_positive": {
+  "basis_rows": 335,
+  "revised_sum": 346891449.22,
+  "spent_sum_spent_null_as_recorded_sum": 75391119.75,
+  "spent_pct_of_revised_derived": 21.73,
+  "rows_spent_over_revised": 12,
+  "rows_spent_null": 0
+ },
+ "spent_vs_initial_initial_positive": {
+  "basis_rows": 1150,
+  "initial_sum": 3626847726.59,
+  "spent_sum": 1304854160.77,
+  "spent_pct_of_initial_derived": 35.98
+ },
+ "by_status": [
+  {
+   "status": "In Progress",
+   "rows": 528,
+   "share_pct": 36.26,
+   "initial_sum": 2821656264.8,
+   "revised_sum": 200767589.0,
+   "spent_sum": 1217493443.13
+  },
+  {
+   "status": "Complete",
+   "rows": 452,
+   "share_pct": 31.04,
+   "initial_sum": 140789255.84,
+   "revised_sum": 29217437.85,
+   "spent_sum": 68432224.53
+  },
+  {
+   "status": "Planned",
+   "rows": 351,
+   "share_pct": 24.11,
+   "initial_sum": 137824569.88,
+   "revised_sum": 84457297.16,
+   "spent_sum": 10478730.57
+  },
+  {
+   "status": "On Hold",
+   "rows": 76,
+   "share_pct": 5.22,
+   "initial_sum": 477227796.67,
+   "revised_sum": 1512225.45,
+   "spent_sum": 5739785.0
+  },
+  {
+   "status": "Scheduled",
+   "rows": 42,
+   "share_pct": 2.88,
+   "initial_sum": 37715252.8,
+   "revised_sum": 19916313.16,
+   "spent_sum": 0.0
+  },
+  {
+   "status": "Cancelled",
+   "rows": 7,
+   "share_pct": 0.48,
+   "initial_sum": 11634586.6,
+   "revised_sum": 11020586.6,
+   "spent_sum": 2839408.47
+  }
+ ],
+ "by_department": [
+  {
+   "department": "Nashville Department of Transportation",
+   "rows": 862,
+   "share_pct": 59.2,
+   "initial_sum_all_rows": 473740682.54,
+   "revised_sum_all_rows": 241478663.77,
+   "spent_sum_all_rows": 35620078.42,
+   "drift_basis_rows": 107,
+   "drift_pct_derived_on_basis": 0.45,
+   "spent_pct_of_revised_on_rev_basis_derived": 13.52
+  },
+  {
+   "department": "Metro Parks",
+   "rows": 215,
+   "share_pct": 14.77,
+   "initial_sum_all_rows": 125281771.37,
+   "revised_sum_all_rows": 42192338.67,
+   "spent_sum_all_rows": 28106812.89,
+   "drift_basis_rows": 138,
+   "drift_pct_derived_on_basis": 2.76,
+   "spent_pct_of_revised_on_rev_basis_derived": 27.65
+  },
+  {
+   "department": "Metro Nashville Public Schools",
+   "rows": 192,
+   "share_pct": 13.19,
+   "initial_sum_all_rows": 553094810.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 0.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Metro Water Services",
+   "rows": 73,
+   "share_pct": 5.01,
+   "initial_sum_all_rows": 1554927218.89,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 832487751.64,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Admin",
+   "rows": 17,
+   "share_pct": 1.17,
+   "initial_sum_all_rows": 76415655.27,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 18773663.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "General Services",
+   "rows": 15,
+   "share_pct": 1.03,
+   "initial_sum_all_rows": 26730000.0,
+   "revised_sum_all_rows": 27233762.24,
+   "spent_sum_all_rows": 2513421.57,
+   "drift_basis_rows": 15,
+   "drift_pct_derived_on_basis": 1.88,
+   "spent_pct_of_revised_on_rev_basis_derived": 9.23
+  },
+  {
+   "department": "WeGo Public Transit",
+   "rows": 13,
+   "share_pct": 0.89,
+   "initial_sum_all_rows": 63908685.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 18992059.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Metro Nashville Police Department",
+   "rows": 12,
+   "share_pct": 0.82,
+   "initial_sum_all_rows": 65100000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 1528930.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "East Bank Development Authority",
+   "rows": 11,
+   "share_pct": 0.76,
+   "initial_sum_all_rows": 17907465.52,
+   "revised_sum_all_rows": 35986684.54,
+   "spent_sum_all_rows": 28571498.36,
+   "drift_basis_rows": 11,
+   "drift_pct_derived_on_basis": 100.96,
+   "spent_pct_of_revised_on_rev_basis_derived": 79.39
+  },
+  {
+   "department": "Finance",
+   "rows": 11,
+   "share_pct": 0.76,
+   "initial_sum_all_rows": 49119400.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 32805548.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Nashville Fire Department",
+   "rows": 8,
+   "share_pct": 0.55,
+   "initial_sum_all_rows": 104000000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 15288219.02,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Information Technology Services",
+   "rows": 6,
+   "share_pct": 0.41,
+   "initial_sum_all_rows": 16204000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 16204000.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "MDHA",
+   "rows": 6,
+   "share_pct": 0.41,
+   "initial_sum_all_rows": 59430754.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 12593792.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Nashville Public Library",
+   "rows": 6,
+   "share_pct": 0.41,
+   "initial_sum_all_rows": 44649958.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 27977134.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "DEC/OEM",
+   "rows": 2,
+   "share_pct": 0.14,
+   "initial_sum_all_rows": 11637326.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 0.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Fairgrounds",
+   "rows": 2,
+   "share_pct": 0.14,
+   "initial_sum_all_rows": 48300000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 19599899.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Metro Action Commission",
+   "rows": 2,
+   "share_pct": 0.14,
+   "initial_sum_all_rows": 4090000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 2049107.8,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Juvenile Justice",
+   "rows": 1,
+   "share_pct": 0.07,
+   "initial_sum_all_rows": 326200000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 211871677.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "MDPH",
+   "rows": 1,
+   "share_pct": 0.07,
+   "initial_sum_all_rows": 1000000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 0.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  },
+  {
+   "department": "Mayor's Office",
+   "rows": 1,
+   "share_pct": 0.07,
+   "initial_sum_all_rows": 5110000.0,
+   "revised_sum_all_rows": 0.0,
+   "spent_sum_all_rows": 0.0,
+   "drift_basis_rows": 0,
+   "drift_pct_derived_on_basis": null,
+   "spent_pct_of_revised_on_rev_basis_derived": null
+  }
+ ],
+ "distinct_departments": 20,
+ "top3_departments_rows": 1269,
+ "top3_departments_share_pct": 87.16,
+ "complete_rows": 452,
+ "complete_share_pct": 31.04,
+ "in_progress_rows": 528,
+ "pct_complete": {
+  "non_null_all": 425,
+  "valid_0_100_rows": 424,
+  "excluded_over_100_rows": 1,
+  "mean_valid_derived": 38.88,
+  "median_valid": 21.5,
+  "at_100_rows": 72,
+  "at_0_rows": 153
+ },
+ "council_districts": {
+  "handling": "CouncilDistricts is a comma-separated string on some rows and zero-padded inconsistently ('06' and '6' both appear). Counts here split multi-value strings and normalise each token to an integer district number. These are mentions, not rows: a multi-district project counts once per district listed, so mentions sum to more than the row count and are never added back to row totals.",
+  "rows_with_district": 1358,
+  "rows_blank_or_null": 98,
+  "multi_district_rows": 137,
+  "total_mentions": 1667,
+  "distinct_districts": 35,
+  "top_districts": [
+   {
+    "district": 19,
+    "mentions": 142,
+    "share_of_mentions_pct": 8.52
+   },
+   {
+    "district": 2,
+    "mentions": 103,
+    "share_of_mentions_pct": 6.18
+   },
+   {
+    "district": 21,
+    "mentions": 100,
+    "share_of_mentions_pct": 6.0
+   },
+   {
+    "district": 6,
+    "mentions": 89,
+    "share_of_mentions_pct": 5.34
+   },
+   {
+    "district": 17,
+    "mentions": 72,
+    "share_of_mentions_pct": 4.32
+   },
+   {
+    "district": 16,
+    "mentions": 71,
+    "share_of_mentions_pct": 4.26
+   },
+   {
+    "district": 5,
+    "mentions": 64,
+    "share_of_mentions_pct": 3.84
+   },
+   {
+    "district": 24,
+    "mentions": 58,
+    "share_of_mentions_pct": 3.48
+   },
+   {
+    "district": 1,
+    "mentions": 53,
+    "share_of_mentions_pct": 3.18
+   },
+   {
+    "district": 26,
+    "mentions": 52,
+    "share_of_mentions_pct": 3.12
+   }
+  ],
+  "all_districts": [
+   {
+    "district": 19,
+    "mentions": 142,
+    "share_of_mentions_pct": 8.52
+   },
+   {
+    "district": 2,
+    "mentions": 103,
+    "share_of_mentions_pct": 6.18
+   },
+   {
+    "district": 21,
+    "mentions": 100,
+    "share_of_mentions_pct": 6.0
+   },
+   {
+    "district": 6,
+    "mentions": 89,
+    "share_of_mentions_pct": 5.34
+   },
+   {
+    "district": 17,
+    "mentions": 72,
+    "share_of_mentions_pct": 4.32
+   },
+   {
+    "district": 16,
+    "mentions": 71,
+    "share_of_mentions_pct": 4.26
+   },
+   {
+    "district": 5,
+    "mentions": 64,
+    "share_of_mentions_pct": 3.84
+   },
+   {
+    "district": 24,
+    "mentions": 58,
+    "share_of_mentions_pct": 3.48
+   },
+   {
+    "district": 1,
+    "mentions": 53,
+    "share_of_mentions_pct": 3.18
+   },
+   {
+    "district": 26,
+    "mentions": 52,
+    "share_of_mentions_pct": 3.12
+   },
+   {
+    "district": 15,
+    "mentions": 50,
+    "share_of_mentions_pct": 3.0
+   },
+   {
+    "district": 28,
+    "mentions": 48,
+    "share_of_mentions_pct": 2.88
+   },
+   {
+    "district": 35,
+    "mentions": 48,
+    "share_of_mentions_pct": 2.88
+   },
+   {
+    "district": 3,
+    "mentions": 43,
+    "share_of_mentions_pct": 2.58
+   },
+   {
+    "district": 20,
+    "mentions": 41,
+    "share_of_mentions_pct": 2.46
+   },
+   {
+    "district": 25,
+    "mentions": 41,
+    "share_of_mentions_pct": 2.46
+   },
+   {
+    "district": 34,
+    "mentions": 41,
+    "share_of_mentions_pct": 2.46
+   },
+   {
+    "district": 8,
+    "mentions": 40,
+    "share_of_mentions_pct": 2.4
+   },
+   {
+    "district": 9,
+    "mentions": 40,
+    "share_of_mentions_pct": 2.4
+   },
+   {
+    "district": 18,
+    "mentions": 39,
+    "share_of_mentions_pct": 2.34
+   },
+   {
+    "district": 30,
+    "mentions": 35,
+    "share_of_mentions_pct": 2.1
+   },
+   {
+    "district": 10,
+    "mentions": 34,
+    "share_of_mentions_pct": 2.04
+   },
+   {
+    "district": 29,
+    "mentions": 34,
+    "share_of_mentions_pct": 2.04
+   },
+   {
+    "district": 33,
+    "mentions": 34,
+    "share_of_mentions_pct": 2.04
+   },
+   {
+    "district": 32,
+    "mentions": 33,
+    "share_of_mentions_pct": 1.98
+   },
+   {
+    "district": 27,
+    "mentions": 32,
+    "share_of_mentions_pct": 1.92
+   },
+   {
+    "district": 7,
+    "mentions": 32,
+    "share_of_mentions_pct": 1.92
+   },
+   {
+    "district": 23,
+    "mentions": 31,
+    "share_of_mentions_pct": 1.86
+   },
+   {
+    "district": 14,
+    "mentions": 29,
+    "share_of_mentions_pct": 1.74
+   },
+   {
+    "district": 13,
+    "mentions": 28,
+    "share_of_mentions_pct": 1.68
+   },
+   {
+    "district": 11,
+    "mentions": 26,
+    "share_of_mentions_pct": 1.56
+   },
+   {
+    "district": 22,
+    "mentions": 25,
+    "share_of_mentions_pct": 1.5
+   },
+   {
+    "district": 4,
+    "mentions": 22,
+    "share_of_mentions_pct": 1.32
+   },
+   {
+    "district": 31,
+    "mentions": 19,
+    "share_of_mentions_pct": 1.14
+   },
+   {
+    "district": 12,
+    "mentions": 18,
+    "share_of_mentions_pct": 1.08
+   }
+  ]
+ },
+ "dates_epoch_ms": {
+  "EstStartDate": {
+   "non_null": 1280,
+   "min": "2005-06-15",
+   "max": "2031-06-30"
+  },
+  "EstFinishDate": {
+   "non_null": 1202,
+   "min": "2016-12-31",
+   "max": "2035-01-20"
+  },
+  "ActStartDate": {
+   "non_null": 634,
+   "min": "2019-01-01",
+   "max": "2026-12-20"
+  },
+  "ActFinishDate": {
+   "non_null": 391,
+   "min": "2024-12-17",
+   "max": "2026-12-30"
+  }
+ },
+ "category_counts": {
+  "<null>": 428,
+  "Paving": 323,
+  "Sidewalk": 129,
+  "Traffic": 110,
+  "Bridge": 84,
+  "Capital": 73,
+  "Bikeway": 64,
+  "Facility Repair": 56,
+  "Guardrail": 51,
+  "Grounds": 49,
+  "Culvert": 27,
+  "TBD": 26,
+  "Design Phase": 13,
+  "Maintenance": 12,
+  "Construction Phase": 4,
+  "Greenway Trail": 3,
+  "Facilities Sustainability": 2,
+  "Street Lights": 1,
+  "New Construction": 1
+ },
+ "phase_counts": {
+  "<null>": 428,
+  "Complete": 348,
+  "Plan Design": 262,
+  "Planning/Scoping": 107,
+  "Ready for Construction": 88,
+  "Construction/Closeout/Warranty": 73,
+  "Under Construction": 56,
+  "90% Plan Design": 21,
+  "30% Plan Design": 20,
+  "Survey": 17,
+  "On Hold": 15,
+  "Acquiring Right-Of-Way": 9,
+  "60% Plan Design": 4,
+  "Bid": 4,
+  "Data Collection": 3,
+  "Future": 1
+ },
+ "human_scale_derived": {
+  "one_in_x_projects_complete": 3.22,
+  "complete_share_pct": 31.04,
+  "spent_pct_of_revised_on_matched_basis": 21.73
+ },
+ "internal_control": "status counts, department counts, and layer counts each sum to the full row count exactly; district mentions are a separate exploded count and are excluded from that control"
+}

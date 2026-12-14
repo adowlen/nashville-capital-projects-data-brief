@@ -1,0 +1,80 @@
+rows 1456 columns ['OBJECTID', 'Department', 'ProjectName', 'AssetType', 'ProjectCategory', 'ProjectSubCategory', 'ProjectType', 'ProjectServiceType', 'ProjectStatus', 'ProjectPhase', 'ProjectLocation', 'CouncilDistricts', 'InitialBudget', 'RevisedBudget', 'TotalSpentToDate', 'ActFinishDate', 'ActStartDate', 'EstFinishDate', 'EstStartDate', 'GlobalID', 'Description', 'Justification', 'NotesToPublic', 'CurrentAmountFunded', 'TotalFundsCommitted', 'ProjectPctComplete', 'ProjectClass', '_layer_id', '_layer_name']
+OBJECTID: null 0 unique 657
+Department: null 0 unique 20
+ProjectName: null 0 unique 1365
+AssetType: null 11 unique 8
+ProjectCategory: null 428 unique 18
+ProjectSubCategory: null 428 unique 55
+ProjectType: null 428 unique 3
+ProjectServiceType: null 428 unique 7
+ProjectStatus: null 0 unique 6
+ProjectPhase: null 428 unique 15
+ProjectLocation: null 689 unique 750
+CouncilDistricts: null 98 unique 118
+InitialBudget: null 6 unique 758
+RevisedBudget: null 428 unique 319
+TotalSpentToDate: null 222 unique 282
+ActFinishDate: null 1065 unique 189
+ActStartDate: null 822 unique 334
+EstFinishDate: null 254 unique 342
+EstStartDate: null 176 unique 392
+GlobalID: null 636 unique 820
+Description: null 2 unique 932
+Justification: null 647 unique 334
+NotesToPublic: null 906 unique 214
+CurrentAmountFunded: null 428 unique 174
+TotalFundsCommitted: null 428 unique 175
+ProjectPctComplete: null 1031 unique 60
+ProjectClass: null 3 unique 5
+_layer_id: null 0 unique 4
+_layer_name: null 0 unique 4
+InitialBudget: null 6 zero 300 negative 0 min 0.0 max 350000000.0 sum 3626847726.59
+  -> rows with InitialBudget > 0: 1150 (rate denominator basis where this field is the denominator)
+RevisedBudget: null 428 zero 693 negative 0 min 0.0 max 50000000.0 sum 346891449.21999997
+  -> rows with RevisedBudget > 0: 335 (rate denominator basis where this field is the denominator)
+TotalSpentToDate: null 222 zero 953 negative 0 min 0.0 max 237071527.0 sum 1304983591.7
+  -> rows with TotalSpentToDate > 0: 281 (rate denominator basis where this field is the denominator)
+CurrentAmountFunded: null 428 zero 849 negative 0 min 0.0 max 14816204.0 sum 78204602.0
+  -> rows with CurrentAmountFunded > 0: 179 (rate denominator basis where this field is the denominator)
+TotalFundsCommitted: null 428 zero 852 negative 0 min 0.0 max 12170734.94 sum 63709996.61
+  -> rows with TotalFundsCommitted > 0: 176 (rate denominator basis where this field is the denominator)
+ProjectPctComplete: null 1031 zero 153 negative 0 min 0.0 max 1000000.0 sum 1016486.0
+  -> rows with ProjectPctComplete > 0: 272 (rate denominator basis where this field is the denominator)
+drift filter both budgets >0: matched 271 excluded 1185
+matched sample (first 3):
+                                Department                                 ProjectName  InitialBudget  RevisedBudget
+16  Nashville Department of Transportation  Demonbreun St From 14th Ave S To 1st Ave S     1537542.66     1537542.66
+21  Nashville Department of Transportation    Clifton Ave From 40th Ave N To Spruce St      275000.00      454384.92
+25  Nashville Department of Transportation  Acklen Park Dr From Murphy Rd To Long Blvd       55000.00       55000.00
+excluded sample (first 5):
+                               Department                                            ProjectName  InitialBudget  RevisedBudget
+0  Nashville Department of Transportation  SYCAMORE CREEK RD - WHITES CREEK PK - COUNTY BOUNDARY       235200.0            0.0
+1  Nashville Department of Transportation                                          Main Gallatin            0.0            0.0
+2  Nashville Department of Transportation                     DABBS AVE - AIR LANE DR - DEAD END        39600.0            0.0
+3  Nashville Department of Transportation             PARK LN - PERCY WARNER BV - VAUGHNS GAP RD        37200.0            0.0
+4  Nashville Department of Transportation                 MCMILLIN ST - CHURCH ST - CHARLOTTE AV        68400.0            0.0
+polarity check: Demonbreun St From 14th Ave S To 1st Ave S revised 1537542.66 - initial 1537542.66 = 0.0
+Counter _layer_name (4 values): {'Lines': 657, 'Points': 636, 'Polygons': 99, 'Countywide': 64}
+Counter Department (20 values): {'Nashville Department of Transportation': 862, 'Metro Parks': 215, 'Metro Nashville Public Schools': 192, 'Metro Water Services': 73, 'Admin': 17, 'General Services': 15, 'WeGo Public Transit': 13, 'Metro Nashville Police Department': 12, 'East Bank Development Authority': 11, 'Finance': 11, 'Nashville Fire Department': 8, 'Nashville Public Library': 6, 'Information Technology Services': 6, 'MDHA': 6, 'Metro Action Commission': 2, 'DEC/OEM': 2, 'Fairgrounds': 2, "Mayor's Office": 1, 'Juvenile Justice': 1, 'MDPH': 1}
+Counter ProjectStatus (6 values): {'In Progress': 528, 'Complete': 452, 'Planned': 351, 'On Hold': 76, 'Scheduled': 42, 'Cancelled': 7}
+Counter ProjectPhase (16 values): {'<null>': 428, 'Complete': 348, 'Plan Design': 262, 'Planning/Scoping': 107, 'Ready for Construction': 88, 'Construction/Closeout/Warranty': 73, 'Under Construction': 56, '90% Plan Design': 21, '30% Plan Design': 20, 'Survey': 17, 'On Hold': 15, 'Acquiring Right-Of-Way': 9, '60% Plan Design': 4, 'Bid': 4, 'Data Collection': 3, 'Future': 1}
+Counter ProjectCategory (19 values): {'<null>': 428, 'Paving': 323, 'Sidewalk': 129, 'Traffic': 110, 'Bridge': 84, 'Capital': 73, 'Bikeway': 64, 'Facility Repair': 56, 'Guardrail': 51, 'Grounds': 49, 'Culvert': 27, 'TBD': 26, 'Design Phase': 13, 'Maintenance': 12, 'Construction Phase': 4, 'Greenway Trail': 3, 'Facilities Sustainability': 2, 'Street Lights': 1, 'New Construction': 1}
+Counter ProjectType (4 values): {'New': 597, '<null>': 428, 'Maintenance': 311, 'Replacement': 120}
+Counter AssetType (8 values): {'Infrastructure': 1063, 'Facilities': 318, 'Other': 39, 'Planning': 21, '<null>': 11, 'Fleet': 2, 'Equipment': 1, 'Systems': 1}
+Counter ProjectClass (6 values): {'Infrastructure': 1125, 'Education': 194, 'Neighborhoods': 83, 'Other': 28, 'Community Safety': 23, '<null>': 3}
+Counter ProjectServiceType (8 values): {'New': 585, '<null>': 428, 'Maintenance/Repairs': 237, 'Replacement': 78, 'Rehabilitation': 74, 'Engineering/Consultant Services': 47, 'Emergency Repair': 6, 'Inspection': 1}
+Counter ProjectSubCategory (56 values): {'<null>': 428, 'Paving': 341, 'New Sidewalk': 116, 'Intersection Improvements': 67, 'Bridge Repairs': 60, 'TBD': 43, 'Guardrail Repairs': 37, 'Roadway Improvements': 29, 'Culvert Replacement': 26, 'New Traffic Signal': 25, 'Carpentry': 25, 'Sidewalk Repairs': 23, 'Protected Bike Lane': 21, 'Bridge Replacement': 18, 'HVAC': 16, 'New Guardrail': 13, 'Shared Bikeway': 13, 'Bike Lane': 13, 'Bikeway Maintenance': 12, 'Information Technology': 11, 'Traffic Calming': 11, 'New Pedestrian Signal': 11, 'Other': 11, 'Electrical': 10, 'Playgrounds': 9, 'Program Study': 7, '30/60/90/100% CD': 5, 'Internal Approval': 5, 'Traffic Study': 4, 'Construction Management': 4, 'Buffered Bike Lane': 3, 'Survey': 3, 'Project Management': 3, 'Plumbing': 3, 'Design': 2, 'New Roadway': 2, 'Bridge Lighting': 2, 'Replace Bridge Deck': 2, 'Construction': 2, 'Program Management': 2, 'Stormwater (including Detention Ponds)': 2, 'Masonry': 2, 'New Lighting Project': 1, 'Street Lights Maintenance': 1, 'Planning and Design': 1, 'Summer Paving': 1, 'Special Ops Summer Paving': 1, 'Culvert Repairs': 1, 'Life Safety Systems': 1, 'Curb Ramp Replacement': 1, 'Guardrail Signs': 1, 'New Bridge': 1, 'Maintenance and Repair Jobs': 1, 'Sports fields': 1, '30/60/90/100 % DD': 1, 'Fire Station': 1}
+name+department pairs: rows 1456 unique 1361 duplicate-pair rows 95
+duplicate rows excluding OBJECTID/GlobalID/_layer: 0
+CouncilDistricts blank/null rows 98 sample values ['01', '05', '15', '23', '19', '28,32', '30', '14,11', '05', '05']
+CouncilDistricts Counter (raw string): {'19': 113, '': 98, '21': 76, '02': 68, '16': 51, '06': 49, '17': 48, '24': 44, '35': 42, '15': 41, '26': 38, '28': 36, '20': 32, '01': 31, '25': 31, '05': 29, '09': 29, '34': 27, '03': 25, '10': 25, '14': 24, '18': 24, '33': 24, '23': 23, '30': 23, '29': 23, '6': 23, '32': 21, '08': 20, '11': 19, '07': 18, '22': 17, '27': 16, '13': 14, '5': 14, '12': 12, '2': 11, '8': 10, '31': 9, '04': 9}
+ProjectPctComplete >100: 1 row(s): [{'ProjectName': 'Various Schools', 'Department': 'Metro Nashville Public Schools', 'ProjectPctComplete': 1000000.0, '_layer_name': 'Countywide'}] - values above 100 are invalid as a percent and are excluded from pct-complete statistics; 0-100 range rows: 424
+layer Countywide: RevisedBudget null 61/64 zero 3 >0 0; InitialBudget sum 453,300,740.27 RevisedBudget sum 0.00 Spent sum 97,944,068.02
+layer Lines: RevisedBudget null 38/657 zero 487 >0 132; InitialBudget sum 383,449,124.73 RevisedBudget sum 132,855,638.31 Spent sum 99,594,827.40
+layer Points: RevisedBudget null 304/636 zero 195 >0 137; InitialBudget sum 2,134,544,931.61 RevisedBudget sum 89,001,335.22 Spent sum 990,686,622.98
+layer Polygons: RevisedBudget null 25/99 zero 8 >0 66; InitialBudget sum 655,552,929.98 RevisedBudget sum 125,034,475.69 Spent sum 116,758,073.30
+TRAP: overall spent over overall revised is NOT a valid rate - most rows carry no RevisedBudget (null or zero), while TotalSpentToDate is recorded on a different, larger set of rows. Spent-vs-revised is computed only on rows with RevisedBudget > 0, where both fields are present for the same projects.
+CouncilDistricts exploded: rows with a district 1358, multi-district rows 137, total mentions 1667, distinct districts after integer normalisation 35; district counts are mentions, not rows, and are never added back to row totals
+unit agreement: spent sum $1,304,983,591.70 over revised sum (rows with RevisedBudget>0) $346,891,449.22 - dollars over dollars
+status counts sum, department counts sum, layer counts sum each = 1456
+AUDIT PASS
